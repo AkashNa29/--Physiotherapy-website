@@ -1,0 +1,148 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #ffffff;
+  color: #243447;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ==============================
+   COMMON SECTION STYLING
+============================== */
+
+section {
+  width: 100%;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 45px;
+}
+
+.section-heading .eyebrow {
+  display: inline-block;
+  color: #159b91;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #173b50;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  color: #687985;
+  font-size: 16px;
+}
+
+/* ==============================
+   BUTTON STYLING
+============================== */
+
+.btn,
+.primary-btn {
+  display: inline-block;
+  padding: 13px 28px;
+  background: #159b91;
+  color: #ffffff;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover,
+.primary-btn:hover {
+  background: #10766f;
+  transform: translateY(-3px);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+  .container {
+    width: 92%;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+  }
+
+  .btn,
+  .primary-btn {
+    padding: 11px 22px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .section-heading h2 {
+    font-size: 24px;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}

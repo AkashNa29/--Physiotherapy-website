@@ -1,0 +1,123 @@
+
+/* Navbar Main */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.06);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: -20px 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: 800;
+  color: #123b46;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #0ca68c;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: left;
+  justify-content: flex-start;
+  gap: 35px;
+  margin-left: 300px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #45565d;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #0ca68c;
+}
+
+/* Appointment Button */
+.nav-links .nav-button {
+  background: #0ca68c;
+  color: #ffffff;
+  padding: 13px 22px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.nav-links .nav-button:hover {
+  background: #087e70;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Mobile Menu Button */
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  color: #123b46;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 15px 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 15px 25px 25px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 14px 0;
+  }
+
+  .nav-links .nav-button {
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .logo {
+    font-size: 23px;
+  }
+}
